@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ma boutique</title>
+    <link rel="shortcut icon" href="images/hero.avif" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-marquee" id="topMarquee">
+      <p>
+        🚨 Livraison gratuite à partir de 50€ – Offre valable jusqu’au dimanche
+        minuit !
+      </p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg px-lg-5">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">SENdigital Marker</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div
+            class="navbar-nav gap-3 justify-content-end align-items-center flex-grow-1"
+          >
+            <a class="nav-link" href="index.html">Produits</a>
+            <a class="nav-link" href="prix.html">Prix</a>
+            <a class="nav-link" href="">Vendeurs</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="container-fluid vendeurs-carousel reveal">
+        <div id="carouselExampleDark" class="carousel carousel-dark slide">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleDark"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleDark"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleDark"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+            <button
+  type="button"
+  data-bs-target="#carouselExampleDark"
+  data-bs-slide-to="3"
+  aria-label="Slide 4"
+></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+              <img src="images/m&accessoire.jpg" alt="..." />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Aissa Marem Seck</h5>
+                <p>Maquillage & accessoires</p>
+              </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+              <img src="images/vendeurs-2.jpg" alt="..." />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Nazaria Dacosta</h5>
+                <p>Produits naturels & bio</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="images/coiffure&soins.jpg" alt="..." />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Nazaria Dacosta</h5>
+                <p>Produits naturels & bio</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="images/coiffure.jpg" alt="..." />
+              <div class="carousel-caption d-none d-md-block">
+                <h5>Oulimata Ba</h5>
+                <p>Spécialiste en soins du visage</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleDark"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleDark"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="container-fluid vendeurs-section reveal">
+        <h1 class="title text-center">Nos Vendeurs</h1>
+        <p class="text text-center mb-lg-3 text-dark">
+          Découvrez nos vendeurs partenaires et leurs meilleures offres.
+        </p>
+        <div class="row mx-lg-5">
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card-vendeurs">
+               <span class="badge">Best Rated</span>
+              <img src="images/m&accessoire.jpg" alt="Vendeur 1" />
+              <h3 class="p-0 m-0">Aissa Marem Seck</h3>
+              <p class="vendeurs-text">Maquillage & accessoires</p>
+              <div class="vendeurs-etoile mb-2">★★★★★ 5.0</div>
+              <button class="btn button mb-3">Voir les produits</button>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card-vendeurs">
+               <span class="badge">disponible</span>
+              <img src="images/coiffure&soins.jpg" alt="Vendeur 1" />
+              <h3 class="p-0 m-0">Fatou Ndoye</h3>
+              <p class="vendeurs-text">Coiffure & soins capillaires</p>
+              <div class="vendeurs-etoile mb-2">★★★★☆ 4.6</div>
+              <button class="btn button mb-3">Voir les produits</button>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card-vendeurs">
+               <span class="badge">Vérifié</span>
+              <img src="images/vendeurs-2.jpg" alt="Vendeur 1" />
+              <h3 class="p-0 m-0">Nazaria Dacosta</h3>
+              <p class="vendeurs-text">Produits naturels & bio</p>
+              <div class="vendeurs-etoile mb-2">★★★★☆ 4.4</div>
+              <button class="btn button mb-3">Voir les produits</button>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-md-6 col-lg-3">
+            <div class="card-vendeurs">
+              <span class="badge">occupe</span>
+              <img src="images/coiffure.jpg" alt="Vendeur 1" />
+              <h3 class="p-0 m-0">Oulimata Ba</h3>
+              <p class="vendeurs-text">Spécialiste en soins du visage</p>
+              <div class="vendeurs-etoile mb-2">★★★★★ 4.9</div>
+              <button class="btn button mb-3">Voir les produits</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="container-fluid footer-section reveal">
+        <div class="row mx-lg-5">
+          <div class="col-sm-6 col-md-6 col-lg-3">
+            <h3>SENdigital Marker</h3>
+            <p>
+              Sublimez votre beauté naturelle avec nos soins d'exception alliant
+              science, nature et élégance.
+            </p>
+            <div class="icon-sociaux">
+              <i class="bi bi-facebook"></i>
+              <i class="bi bi-instagram"></i>
+              <i class="bi bi-twitter"></i>
+              <i class="bi bi-pinterest"></i>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-6 col-lg-3">
+            <h3>Navigation</h3>
+            <div class="menu-footer">
+              <p><a href="index.html">Produit</a></p>
+              <p><a href="prix.html">Prix</a></p>
+              <p><a href="vendeurs.html">Vendeurs</a></p>
+              <p><a href="#">FAQ</a></p>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-6 col-lg-3">
+            <h3>Contact</h3>
+            <p>📍 123 Rue Élégante, Paris</p>
+            <p><a href="#">📞 +33 1 23 45 67 89</a></p>
+            <p><a href="#">✉️ contact@beaute-elegante.sn</a></p>
+            <p>🕘 Lun - Ven : 9h à 18h</p>
+          </div>
+
+          <div class="col-sm-6 col-md-6 col-lg-3">
+            <h3>Newsletter</h3>
+            <p>Recevez nos conseils beauté et nos offres exclusives.</p>
+
+            <div class="newsletter-box">
+              <input type="email" placeholder="Votre email" />
+              <button type="button">S'inscrire</button>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4 mx-lg-3" />
+        <p class="text-center">
+          © 2025 Beauté Élégante. Tous droits réservés. Créé avec ❤️ par Pape
+          Seck.
+        </p>
+      </footer>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="main.js"></script>
+    <script src="vendeurs.js"></script>
+  </body>
+</html>
